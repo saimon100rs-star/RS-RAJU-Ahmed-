@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RS 2027 Calendar</string>
+    <string name="app_logo_desc">RS 2027 Calendar emblem</string>
+    <string name="prev_month_desc">Previous month</string>
+    <string name="next_month_desc">Next month</string>
+    <string name="toggle_theme_desc">Toggle light or dark theme</string>
+    <string name="delete_note_desc">Delete note</string>
+    <string name="offline_badge_en">OFFLINE CALENDAR • 2027</string>
+    <string name="offline_badge_bn">অফলাইন ক্যালেন্ডার • ২০২৭</string>
+    <string name="footer_en">RS 2027 Calendar • Works 100% Offline</string>
+    <string name="footer_bn">আরএস ২০২৭ ক্যালেন্ডার • সম্পূর্ণ অফলাইনে চলে</string>
+    <string name="notes_title_en">Personal Notes</string>
+    <string name="notes_title_bn">ব্যক্তিগত নোট</string>
+    <string name="note_hint_en">Write your note for this day…</string>
+    <string name="note_hint_bn">এই দিনের জন্য আপনার নোট লিখুন…</string>
+    <string name="save_note_en">Save Note</string>
+    <string name="save_note_bn">নোট সংরক্ষণ</string>
+    <string name="clear_note_en">Clear</string>
+    <string name="clear_note_bn">মুছুন</string>
+    <string name="saved_notes_en">Saved 2027 Notes</string>
+    <string name="saved_notes_bn">সংরক্ষিত ২০২৭ নোটসমূহ</string>
+    <string name="empty_notes_en">No notes saved yet for 2027. Tap any date and add a reminder or personal note.</string>
+    <string name="empty_notes_bn">২০২৭ সালের কোনো নোট এখনো সংরক্ষণ করা হয়নি। যেকোনো তারিখে ট্যাপ করে নোট যোগ করুন।</string>
+    <string name="note_saved_toast_en">Note saved offline</string>
+    <string name="note_saved_toast_bn">নোট অফলাইনে সংরক্ষিত হয়েছে</string>
+    <string name="note_cleared_toast_en">Note removed</string>
+    <string name="note_cleared_toast_bn">নোট মুছে ফেলা হয়েছে</string>
+</resources>

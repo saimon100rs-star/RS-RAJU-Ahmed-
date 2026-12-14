@@ -1,0 +1,6 @@
+{
+  "name": "RS 2027 Calendar",
+  "description": "Offline bilingual (Bengali & English) 2027 calendar with personal daily notes, holiday highlights, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
